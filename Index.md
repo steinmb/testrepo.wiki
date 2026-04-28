@@ -1,3 +1,3 @@
 
-* [En](dir1/test.md)
-* [To](dir2/test.md)
+* [En](test.md)
+* [To](test2.md)
